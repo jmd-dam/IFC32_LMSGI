@@ -1,0 +1,53 @@
+/* Flexbox permite colocar main y aside en la misma fila. */
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f5f6f7;
+  color: #263238;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-start;
+  row-gap: 24px;
+  min-height: 100vh;
+}
+/* El título y el menú quedan en extremos opuestos. */
+header {
+  flex: 0 0 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 28px;
+  background: #2c3e50;
+  color: white;
+}
+header h1 { margin: 0; }
+nav ul { display: flex; gap: 20px; list-style: none; padding: 0; margin: 0; }
+nav a { color: white; text-decoration: none; }
+nav a:hover, nav a:focus-visible { color: #a9e8bc; text-decoration: underline; }
+/* Tarjetas del blog. */
+main { flex: 0 0 70%; min-width: 0; padding: 0 0 0 20px; }
+article {
+  background: white;
+  border-left: 4px solid #27ae60;
+  box-shadow: 0 2px 8px rgba(0,0,0,.12);
+  padding: 20px;
+  margin-bottom: 16px;
+}
+article:last-child { margin-bottom: 0; }
+article h2 { margin-top: 0; }
+article p { margin-bottom: 0; line-height: 1.6; }
+/* Consejos de viaje y viñetas verdes. */
+aside { flex: 0 0 28%; min-width: 0; background: #ecf0f1; padding: 20px; }
+aside h2 { color: #196b3b; margin-top: 0; }
+aside li { margin-bottom: 12px; line-height: 1.5; }
+aside li::marker { color: #27ae60; }
+/* El pie ocupa una fila entera. */
+footer { flex: 0 0 100%; background: #2c3e50; color: #ecf0f1; text-align: center; padding: 16px; margin-top: auto; }
+/* En móvil, los consejos pasan debajo de los artículos. */
+@media (max-width: 700px) {
+  header { flex-direction: column; gap: 16px; text-align: center; }
+  main, aside { flex-basis: 100%; }
+  main { padding: 0 16px; }
+}
