@@ -67,9 +67,6 @@ También puse comillas en el `href` y cerré `</body>` de forma explícita. El e
 </html>
 ```
 
-**GitHub:** [Añadir URL del repositorio o ZIP]  
-**Loom:** [Añadir URL del vídeo]
-
 ## Ejercicio 2 – Diseño CSS (3 puntos)
 
 Dejé el HTML en catalán y apliqué el diseño desde `css/estil.css`. Con Flexbox, los artículos ocupan el 70 % y los consejos el 28 %, con un hueco entre las dos columnas. En pantallas de hasta 700 px, los consejos pasan debajo de los artículos. La cabecera también usa Flexbox para poner el título a la izquierda y el menú a la derecha.
@@ -188,8 +185,6 @@ footer { flex: 0 0 100%; background: #2c3e50; color: #ecf0f1; text-align: center
 
 ![Página renderizada del ejercicio 2](ejercicio2/captura.png)
 
-**GitHub:** [Añadir URL]  
-**Loom:** [Añadir URL]
 
 ## Ejercicio 3 – Sitio web de cuatro páginas (4 puntos)
 
@@ -319,7 +314,6 @@ La página de recursos busca el vídeo en `videos/patrimoni.mp4`. El enunciado i
         <li>Parque Nacional de Garajonay (Canarias, 1986)</li>
         <li>Pirineos – Monte Perdido (Aragón/Navarra, 1997)</li>
       </ul>
-      <!-- La ilustración tiene su propio pie de foto. -->
       <figure>
         <img src="imatges/pirineus.svg" alt="Ilustración de montañas nevadas y un valle verde" width="640" height="320">
         <figcaption>Ilustración de un paisaje de montaña.</figcaption>
@@ -410,5 +404,7 @@ main a { color: #245c43; }
 @media (max-width: 600px) { main { padding: 14px; } th, td { padding: 6px; } }
 ```
 
-**GitHub:** [Añadir URL]  
-**Loom:** [Añadir URL]
+
+
+**GitHub:** [https://github.com/jmd-dam/IFC32_LMSGI/tree/main/Tasca_2_solucion]  
+**Loom:** [https://drive.google.com/file/d/1CiEgevvV9dkod7zMf7lkWVO_RS3y7qvV/view?usp=drive_link]
